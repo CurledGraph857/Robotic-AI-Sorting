@@ -20,9 +20,9 @@ A computer vision-driven sorting simulation developed using MATLAB. Exploring au
 ## Performance Goals
 | Metric | Initial Target | Result |
 |---|---|---|
-| Object detection accuracy | >95% |   / |
-| Object localisation error | <15% |   / |
-| Success grip rate | >80% |   / |
-| Sorting accuracy | >95% |   / | 
-| Average sorting time | <10 seconds |   / |
-| Consecutive successful autonomous sorting attempts | 100 |   / |
+| Object detection accuracy | >95% | / |
+| Object localisation error | <15% | / |
+| Success grip rate | >80% | / |
+| Sorting accuracy | >95% | / | 
+| Average sorting time | <10 seconds | / |
+| Consecutive successful autonomous sorting attempts | 100 | / |
