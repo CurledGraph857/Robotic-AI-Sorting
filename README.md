@@ -7,7 +7,7 @@ A computer vision-driven sorting simulation developed using MATLAB. Exploring au
 | 100% | MATLAB license | Student license |
 | 100% | MATLAB environment configuration | |
 | 100% | Franka Emika Panda robot model integration | Robotic arm |
-| 100% | Joint Movement and trajectory generation | Move Joint 1 by 90 degrees and add trajectory graph |
+| 100% : 29/12/26 | Joint Movement and trajectory generation | Move Joint 1 by 90 degrees and add trajectory graph |
 | 0% | Simulated monitoring dashboard | Interactive interface for engineer view and fine tuning|
 | 0% | Inverse kinematics | |
 | 0% | Virtual camera vision | |
