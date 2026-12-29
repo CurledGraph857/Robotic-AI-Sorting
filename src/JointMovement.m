@@ -3,7 +3,6 @@ clc;
 close all;
 
 robot = loadrobot("frankaEmikaPanda", "DataFormat","row");
-
 qHome = homeConfiguration(robot);
 
 angleChange = 90;
@@ -13,7 +12,6 @@ t = 0:1/fps:time;
 trajectory = (angleChange/2) * (1 - cos(2*pi*t/time));
 
 figure;
-
 show(robot, qHome, "frames", "off");
 
 %Environment settings
@@ -30,8 +28,6 @@ box on;
 camlight('headlight');
 lighting gouraud;
 axis manual;
-angles = linspace(0,45,90);
-backangles = linspace(45,0,90)
 %End of environment settings
 
 for i = 1:length(trajectory)
@@ -42,7 +38,13 @@ for i = 1:length(trajectory)
     pause(1/fps);
 end
 
-
+%Trajectory graph
+figure;
+plot(t, trajectory, "white", "LineWidth", 2);
+xlabel("Time (seconds)");
+ylabel("Anglular Displacement (degrees)");
+title("Franka Panda - Joint 1 Trajectory");
+%End of trajectory graph
 
 
 
