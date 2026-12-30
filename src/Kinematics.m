@@ -33,7 +33,6 @@ JacobianTable = array2table(J, 'VariableNames', {'Joint 1', 'Joint 2', 'Joint 3'
 disp("Jacobian matrix (in mm/rad):");
 disp(JacobianTable);
 
-
 jointChanges = deg2rad([2; 3; 0; 0; 0; 0; 0]);
 predictedDisplacement = J * jointChanges;
 disp(predictedDisplacement);
@@ -45,4 +44,10 @@ actualDisplacement = (Tnew(1:3,4) - originalPosition) * 1000;
 disp(actualDisplacement);
 
 predictionError = norm(actualDisplacement - predictedDisplacement);
-disp(predictionError)
+disp(predictionError) 
+%End of Jacobian matrix calculation
+
+%Moores-Penrose pseudoinverse calculation
+targetPosition = [0.05; 0.05; 0.05];
+positionError = (targetPosition - originalPosition)*1000;
+jointChanges = pinv(J) * positionError;
