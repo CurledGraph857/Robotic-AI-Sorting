@@ -8,8 +8,8 @@ A computer vision-driven sorting simulation developed using MATLAB. Exploring au
 | 22/12/26 | MATLAB environment configuration | |
 | 22/12/26 | Franka Emika Panda robot model integration | Robotic arm |
 | 29/12/26 | Joint Movement and trajectory generation | Move Joint 1 by 90 degrees and add trajectory graph |
-| - | Learn forward kinematics | |
-| - | Inverse kinematics | |
+| 30/12/26 | Understand forward kinematics | |
+| - | Understand and implement inverse kinematics | |
 | - | Virtual camera vision | |
 | - | Computer vision object detection | |
 | - | Autonomous pick-and-place | |
